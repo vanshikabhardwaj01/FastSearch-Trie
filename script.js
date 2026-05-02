@@ -64,29 +64,45 @@ const suggestionsBox = document.getElementById('suggestionsBox');
 const wordCountSpan = document.getElementById('wordCount');
 const searchTimeSpan = document.getElementById('searchTime');
 
-// Mock Dictionary
 const dictionary = [
-    "algorithm", "application", "apple", "api", "array", "architecture",
-    "binary", "boolean", "byte", "backend", "bandwidth", "bug", "build",
-    "cache", "compiler", "cpu", "cloud", "component", "cluster", "code",
-    "database", "debug", "deployment", "docker", "domain", "data", "design",
-    "encryption", "exception", "ethernet", "endpoint", "execute", "engine",
-    "framework", "function", "frontend", "firewall", "file", "format",
-    "github", "gateway", "graph", "gui", "gigabyte", "generate",
-    "hardware", "hash", "host", "html", "http", "heap", "hexadecimal",
-    "interface", "integer", "iteration", "ip", "index", "instance",
-    "javascript", "json", "java", "join", "kernel", "kubernetes", "key",
-    "linux", "loop", "latency", "logic", "library", "load", "local",
-    "machine", "memory", "module", "malware", "method", "model",
-    "network", "node", "null", "namespace", "number", "native",
-    "object", "operating", "output", "open", "option", "operator",
-    "python", "protocol", "packet", "parameter", "pointer", "port",
-    "query", "queue", "quota", "quote", "router", "runtime", "ram", "react", "rest", "ruby", "request",
-    "software", "server", "sql", "syntax", "system", "script", "string",
-    "token", "thread", "terminal", "tcp", "type", "tree", "trie",
-    "unix", "url", "user", "ui", "ux", "update", "upload",
-    "variable", "virtual", "void", "vpn", "version", "value",
-    "web", "window", "wrapper", "xml", "yaml", "zip"
+    // Technology & CS Terms
+    "algorithm", "application", "apple", "api", "array", "architecture", "artificial intelligence", "agile",
+    "binary", "boolean", "byte", "backend", "bandwidth", "bug", "build", "blockchain", "bootstrap",
+    "cache", "compiler", "cpu", "cloud", "component", "cluster", "code", "cybersecurity", "c++", "c#",
+    "database", "debug", "deployment", "docker", "domain", "data", "design", "django", "devops",
+    "encryption", "exception", "ethernet", "endpoint", "execute", "engine", "express.js", "elastic",
+    "framework", "function", "frontend", "firewall", "file", "format", "flask", "flutter", "firebase",
+    "github", "gateway", "graph", "gui", "gigabyte", "generate", "golang", "graphql", "google",
+    "hardware", "hash", "host", "html", "http", "heap", "hexadecimal", "hadoop", "heroku",
+    "interface", "integer", "iteration", "ip", "index", "instance", "ios", "iot", "infrastructure",
+    "javascript", "json", "java", "join", "kernel", "kubernetes", "key", "kotlin", "kafka",
+    "linux", "loop", "latency", "logic", "library", "load", "local", "laravel", "lambda",
+    "machine", "memory", "module", "malware", "method", "model", "mongodb", "microservices", "mysql",
+    "network", "node", "null", "namespace", "number", "native", "next.js", "nginx", "nosql",
+    "object", "operating", "output", "open", "option", "operator", "oracle", "oauth",
+    "python", "protocol", "packet", "parameter", "pointer", "port", "postgresql", "php", "perl",
+    "query", "queue", "quota", "quote", "quantum",
+    "router", "runtime", "ram", "react", "rest", "ruby", "request", "redis", "rust", "redux",
+    "software", "server", "sql", "syntax", "system", "script", "string", "spring", "swift", "scala",
+    "token", "thread", "terminal", "tcp", "type", "tree", "trie", "typescript", "tailwind",
+    "unix", "url", "user", "ui", "ux", "update", "upload", "ubuntu",
+    "variable", "virtual", "void", "vpn", "version", "value", "vue.js", "vim",
+    "web", "window", "wrapper", "xml", "yaml", "zip",
+    
+    // Global Cities
+    "new york", "new delhi", "new orleans", "newcastle", "newark", "newport", "nairobi", "naples",
+    "tokyo", "toronto", "taipei", "tehran", "toulouse", "tampa", "tbilisi", "tucson",
+    "london", "los angeles", "lisbon", "lima", "lagos", "lyon", "leeds", "lahore",
+    "paris", "prague", "portland", "phoenix", "perth", "pune", "pretoria", "panama",
+    "mumbai", "madrid", "melbourne", "montreal", "miami", "manila", "munich", "milan",
+    "sydney", "seoul", "san francisco", "singapore", "sao paulo", "seattle", "stockholm", "shanghai",
+    
+    // Famous Movies
+    "the matrix", "the godfather", "the dark knight", "the lord of the rings", "the avengers", "the terminator",
+    "star wars", "star trek", "spiderman", "superman", "shrek", "spirited away", "schindler's list",
+    "inception", "interstellar", "iron man", "indiana jones", "it", "inglourious basterds",
+    "avatar", "alien", "avengers", "american psycho", "apollo 13", "aladdin", "aquaman",
+    "jurassic park", "jaws", "joker", "john wick", "jumanji", "django unchained", "dune"
 ];
 
 // Load Dictionary

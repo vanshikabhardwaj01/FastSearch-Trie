@@ -130,8 +130,9 @@ input::placeholder {
 }
 
 .suggestion-item .highlight {
-    color: var(--hover);
-    font-weight: 600;
+    background-color: transparent;
+    color: var(--primary);
+    font-weight: 700;
 }
 
 .stats {
